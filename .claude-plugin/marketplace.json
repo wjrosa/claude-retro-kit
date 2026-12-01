@@ -1,0 +1,12 @@
+{
+  "name": "retro-kit",
+  "owner": { "name": "IndigoWare" },
+  "metadata": { "description": "claude-retro-kit: weekly session retros and a monthly token diet for heavy Claude Code users." },
+  "plugins": [
+    {
+      "name": "retro-kit",
+      "source": "./plugin",
+      "description": "Weekly retro over your Claude Code transcripts (turns repeated work into tools, memories and skill fixes) and a monthly token diet for oversized skills, memories and CLAUDE.md files."
+    }
+  ]
+}

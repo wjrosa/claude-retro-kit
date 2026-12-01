@@ -1,0 +1,10 @@
+{
+  "name": "retro-kit",
+  "version": "1.0.0",
+  "description": "Weekly retro over your Claude Code transcripts that turns repeated commands, corrections and errors into tools, memories and skill fixes; a monthly token diet that shrinks oversized skills, memories and CLAUDE.md files; plus cheap log-reader / bulk-search / mechanical-edit agents and a memory-hygiene skill.",
+  "author": { "name": "IndigoWare" },
+  "homepage": "https://github.com/wjrosa/claude-retro-kit",
+  "repository": "https://github.com/wjrosa/claude-retro-kit",
+  "license": "MIT",
+  "keywords": ["retro", "retrospective", "tokens", "cost", "memory", "skills", "agents"]
+}

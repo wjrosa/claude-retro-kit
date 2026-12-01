@@ -1,0 +1,21 @@
+{
+  "_comment": "Copy to projects.json. One entry per project. transcripts = folder-name prefixes under ~/.claude/projects (the project path with every :\\/ replaced by '-'); root = scanned for git repos (depth 2) and .claude/skills; memory = the project's memory folder; skill_dirs = extra skill folders; launcher = optional *claude.ps1 (name in ~/.local/bin, or a full path) the session opens through, else plain `claude` in root; slot = weekday + time of its scheduled task (stagger them).",
+  "my-game": {
+    "name": "My Game",
+    "transcripts": ["C--work-my-game"],
+    "root": "C:\\work\\my-game",
+    "memory": "~/.claude/projects/C--work-my-game/memory",
+    "skill_dirs": [],
+    "launcher": "",
+    "slot": "Monday 10:00"
+  },
+  "website": {
+    "name": "Company website",
+    "transcripts": ["D--sites-company"],
+    "root": "D:\\sites\\company",
+    "memory": "~/.claude/projects/D--sites-company/memory",
+    "skill_dirs": [],
+    "launcher": "",
+    "slot": "Monday 10:20"
+  }
+}

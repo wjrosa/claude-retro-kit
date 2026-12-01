@@ -1,0 +1,7 @@
+{
+  "memory_stores": [],
+  "scoped_skills": [
+    { "skills": ["acme-*", "deploy-acme"], "projects": ["acme"] },
+    { "skills": ["unity-*"], "projects": ["my-unity-game", "other-unity-game"] }
+  ]
+}
